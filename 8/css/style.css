@@ -1,0 +1,30 @@
+/* Animation 1: Fade ind og ud */
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.fade-in-out {
+  animation: fadeInOut 3s ease-in-out infinite;
+}
+/* Animation 2: Farveskift */
+@keyframes colorChange {
+  0% {
+    color: red;
+  }
+  50% {
+    color: green;
+  }
+  100% {
+    color: blue;
+  }
+}
+.color-change {
+  animation: colorChange 4s linear infinite;
+}
